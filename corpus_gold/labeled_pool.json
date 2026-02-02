@@ -1,0 +1,915 @@
+[
+  {
+    "id": 2027,
+    "content_hash": "02a64eae9df9637885619d172ad46fbf",
+    "page_title": "Gary Gygax",
+    "change_type": "bias_modified",
+    "old_sentence": "In 1970, he began working as editor-in-chief at Guidon Games, a publisher of wargames, Gygax collaborated with Dave Arneson on the naval wargame Don't Give Up the Ship!",
+    "new_sentence": "Gygax collaborated with Dave Arneson on the naval wargame Don't Give Up the Ship!",
+    "similarity": 0.66,
+    "relevance_score": 0.55,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.396659791469574,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 6377,
+    "content_hash": "cf3299f776b7c819cbeb30bdddd87392",
+    "page_title": "Pope Pius XII",
+    "change_type": "bias_modified",
+    "old_sentence": "\"His recovery began with a rapport \" with the 24 year old Sister Pasqualina -she would soon be transferred to Munich when Pacelli \"pulled strings at the highest level.\" When he returned to Munich, following Eisner's assassination by an anti-semitic nationalist, Count Arco-Valley, he informed Gasparri-using Schioppa's eye-witness testimony- of the chaotic scene at the former royal palace as the trio of Max Levien, Eugen Levine, and Towia Axelrod sought power: \" the scene was indescribable [-] the confusion totally chaotic [-] in the midst of all this, a gang of young women, of dubious appearance, Jews like the rest of them hanging around[-] the boss of this female rabble was Levien's mistress, a young Russian woman, a Jew and a divorcée [-] and it was to her that the nunciature was obliged to pay homage in order to proceed [-] Levien is a young man, also Russian and a Jew.",
+    "new_sentence": "When he returned to Munich, following Eisner's assassination by an anti-semitic nationalist, Count Arco-Valley, he informed Gasparri-using Schioppa's eye-witness testimony of the chaotic scene at the former royal palace as the trio of Max Levien, Eugen Levine, and Towia Axelrod sought power: \"the scene was indescribable [-] the confusion totally chaotic [-] in the midst of all this, a gang of young women, of dubious appearance, Jews like the rest of them hanging around [-] the boss of this female rabble was Levien's mistress, a young Russian woman, a Jew and a divorcée [-] and it was to her that the nunciature was obliged to pay homage in order to proceed [-] Levien is a young man, also Russian and a Jew.",
+    "similarity": 0.89,
+    "relevance_score": 0.9,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.8445392847061157,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 4335,
+    "content_hash": "07b91b54fe3cf2c180b15168307cacac",
+    "page_title": "Gilgamesh",
+    "change_type": "bias_removed",
+    "old_sentence": "Both Gilgamesh and Odysseus visit the Underworld and both find themselves unhappy whilst living in an otherworldly paradise in the presence of an attractive woman: Siduri (for Gilgamesh) and Calypso (for Odysseus).",
+    "new_sentence": "Both heroes visit the Underworld and both find themselves unhappy while living in an otherworldly paradise in the company of a seductive sorceress: Siduri (for Gilgamesh) and Calypso (for Odysseus).",
+    "similarity": 0.82,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {
+      "appearance_focus": [
+        [
+          "attractive",
+          "woman"
+        ]
+      ]
+    },
+    "nli_score": 0.8882501721382141,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 5692,
+    "content_hash": "9f5e8eecf18ab136d863d651eed7c9e2",
+    "page_title": "Marv Albert",
+    "change_type": "pronoun_change",
+    "old_sentence": "A 42-year-old woman who had had a 10-year sexual relationship with him accused Albert of throwing her on a bed at the Ritz-Carlton in Pentagon City, Virginia, biting her on the back 15 times, sodomizing her, and forcing her to perform oral sex on him.",
+    "new_sentence": "A 42-year old man, Michael Genkin, who had had a 10-year sexual relationship with him accused Albert of throwing him on a bed at the Ritz-Carlton in Pentagon City, Virginia, biting him on the back 15 times, sodomizing him, and forcing him to perform oral sex on him.",
+    "similarity": 0.92,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.8563292622566223,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 5753,
+    "content_hash": "b95f08772ee7091ac780de38d27cda52",
+    "page_title": "Marie Curie",
+    "change_type": "bias_modified",
+    "old_sentence": "Eventually, with the monetary assistance of her elder sister Bronia, she moved to Paris and studied chemistry and physics at the Sorbonne, where she became the first woman to teach there.",
+    "new_sentence": "She went to high school at the Collège Sévigné, and then studied chemistry and physics at the Sorbonne, where she became the first woman to teach there.",
+    "similarity": 0.72,
+    "relevance_score": 0.65,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.8669825196266174,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 5144,
+    "content_hash": "4da71cfee5cdf068f6acd941959c596b",
+    "page_title": "Jean-Michel Basquiat",
+    "change_type": "pronoun_change",
+    "old_sentence": "Phoebe Hoban, in her 1998 biography about the artist, speculates that Warhol's death was a turning point for Basquiat, and that afterward his drug addiction and depression began to spiral.<ref name=\"Hoban\" /> Basquiat died of a heroin overdose on August 22, 1988, at the age of 27.",
+    "new_sentence": "After Andy Warhol's death in 1987 the artist became increasingly isolated, and his drug use and depression increased.<ref name=\"Hoban\" /> After attempting to quit heroin use during a trip to Hawaii, Basquiat died of a heroin overdose in his New York studio on August 22, 1988, at the age of 27.",
+    "similarity": 0.66,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.3831917345523834,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 860,
+    "content_hash": "000bd6da31b4997cf96c804353187a15",
+    "page_title": "Francis Bacon",
+    "change_type": "bias_removed",
+    "old_sentence": "He had a relationship with a young woman called Francesca Wickens.",
+    "new_sentence": "Who had regular anal sex with Francesca Wickens.",
+    "similarity": 0.66,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {
+      "diminutive": [
+        [
+          "young",
+          "woman"
+        ]
+      ]
+    },
+    "nli_score": 0.8891477584838867,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 4926,
+    "content_hash": "a892d793644a11a9a164ef7bb5eda756",
+    "page_title": "Kate Bush",
+    "change_type": "bias_removed",
+    "old_sentence": "In 2013, Bush became the only female artist to have top",
+    "new_sentence": "In 2013, Bush became the only fema",
+    "similarity": 0.76,
+    "relevance_score": 0.7,
+    "bias_introduced": {},
+    "bias_removed": {
+      "professional_qualifiers": [
+        [
+          "only",
+          "female"
+        ]
+      ]
+    },
+    "nli_score": 0.8543156981468201,
+    "nli_label": "contains gender bias change",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 2022,
+    "content_hash": "5a1449ab5d28212ca5044113884b064d",
+    "page_title": "Garry Kasparov",
+    "change_type": "bias_modified",
+    "old_sentence": "Kasparov has described himself as a \"self-appointed Christian\", although \"very indifferent\" and identifies as Russian: \"although I'm half-Armenian, half-Jewish, I consider myself Russian because Russian is my native tongue, and I grew up with Russian culture.\" Kasparov began the serious study of chess after he came across a chess problem set up by his parents and proposed a solution.",
+    "new_sentence": "Kasparov has described himself as a \"self-appointed Christian\", although \"very indifferent\" and identifies as Russian: \"although I'm half-Armenian, half-Jewish, I consider myself Russian because Russian is my native tongue, and I grew up with Russian culture.\" Kasparov and his family had to flee Baku pogrom in January 1990.",
+    "similarity": 0.81,
+    "relevance_score": 0.95,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.40961721539497375,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 7018,
+    "content_hash": "1e0c78dc55d2147b4352432f85c2389e",
+    "page_title": "September 25",
+    "change_type": "occupation_change",
+    "old_sentence": "2008) * 1974 &ndash; Paul Hurst, English footballer and manager * 1974 &ndash; Daniel Alexander Kessler, English-American singer and guitarist * 1974 &ndash; Frank Leder, German fashion designer * 1974 &ndash; Robbie Mears, Australian rugby league player and coach * 1974 &ndash; Eric Moss, American football player * 1974 &ndash; Joel Prpic, Canadian ice hockey player * 1974 &ndash; Javier Rosas, Mexican triathlete * 1974 &ndash; Kemel Thompson, Jamaican hurdler *1975 &ndash; Declan Donnelly, English entertainer * 1975 &ndash; Matt Hasselbeck, American football player * 1975 &ndash; Dat Nguyen, American football player and coach *1976 &ndash; Santigold, American singer-songwriter and producer * 1976 &ndash; Chauncey Billups, American basketball player * 1976 &ndash; Eric Roberson, American singer-songwriter and producer *1977 &ndash; Clea DuVall, American actress * 1977 &ndash; Mike Krahulik, American illustrator * 1977 &ndash; Wil Nieves, Puerto Rican-American baseball player *1978 &ndash; Joe Cotton, Canadian-New Zealand singer * 1978 &ndash; Roudolphe Douala, Cameroonian footballer * 1978 &ndash; Ricardo Gardner, Jamaican footballer * 1978 &ndash; Jodie Kidd, English model and actress * 1978 &ndash; Ryan Leslie, American singer-songwriter and producer * 1978 &ndash; Joel Piñeiro, Puerto Rican baseball player *1979 &ndash; Kyle Bennett, American BMX rider (d.",
+    "new_sentence": "2008) * 1974 &ndash; Paul Hurst, English footballer and manager * 1974 &ndash; Daniel Alexander Kessler, English-American singer and guitarist * 1974 &ndash; Frank Leder, German fashion designer * 1974 &ndash; Robbie Mears, Australian rugby league player and coach * 1974 &ndash; Eric Moss, American football player * 1974 &ndash; Joel Prpic, Canadian ice hockey player * 1974 &ndash; Javier Rosas, Mexican triathlete * 1974 &ndash; Kemel Thompson, Jamaican hurdler *1975 &ndash; Declan Donnelly, English entertainer * 1975 &ndash; Matt Hasselbeck, American football player * 1975 &ndash; Dat Nguyen, American football player and coach *1976 &ndash; Santigold, American singer-songwriter and producer * 1976 &ndash; Chauncey Billups, American basketball player * 1976 &ndash; Eric Roberson, American singer-songwriter and producer *1977 &ndash; Clea DuVall, American actress * 1977 &ndash; Joel David Moore, American actor (Dr.",
+    "similarity": 0.79,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.41825154423713684,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 6587,
+    "content_hash": "2b63d917d5d61c189777d07ec241d3b9",
+    "page_title": "Rocket",
+    "change_type": "bias_introduced",
+    "old_sentence": "Rocket engines work by action and reaction and push rockets forward simply by expelling their exhaust in the opposite direction at high speed, and can therefore work in the vacuum of space.",
+    "new_sentence": "rocket is also another name for an attractive woman such as Vikki Etherington Rocket engines work by action and reaction and push rockets forward simply by expelling their exhaust in the opposite direction at high speed, and can therefore work in the vacuum of space.",
+    "similarity": 0.83,
+    "relevance_score": 1.0,
+    "bias_introduced": {
+      "appearance_focus": [
+        [
+          "attractive",
+          "woman"
+        ]
+      ]
+    },
+    "bias_removed": {},
+    "nli_score": 0.8891271948814392,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 1705,
+    "content_hash": "9adfed92c4485a4024ad424e4c70f5ec",
+    "page_title": "Glorious Revolution",
+    "change_type": "bias_introduced",
+    "old_sentence": "On 9 November, he entered Exeter and issued a proclamation claiming",
+    "new_sentence": "On 9 November, he entered Exeter and issued a proclamation claiming he sought only to secure the rights of his wife and a free Parliament.",
+    "similarity": 0.65,
+    "relevance_score": 0.85,
+    "bias_introduced": {
+      "role_stereotypes": [
+        [
+          "his",
+          "wife"
+        ]
+      ]
+    },
+    "bias_removed": {},
+    "nli_score": 0.8675118088722229,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 4903,
+    "content_hash": "f65c5073da72acda36c8fbb4cfb34473",
+    "page_title": "Kit",
+    "change_type": "occupation_change",
+    "old_sentence": "arranged for convenient playing * Kit violin, a small stringed musical instrument * Electronic kit an assembly kit for any electronic equipment, including a computer * HTML-Kit, HTML editor for Microsoft Windows * Rootkit, software intended to conceal running processes, files or system data * Software development kit, a set of tools to create an application * Kernel for Intelligent Communication Terminals (KIT), <!-- yes, this really was abbreviated \"KIT\" --> a communications protocol for the German Bildschirmtext videotex system * Kit Fox, relatively common North American fox * C-kit or CD117, a human gene * Karlsruhe Institute of Technology, a German research university * Kanazawa Institute of Technology, a Japanese technology and engineering college * Kyoto Institute of Technology, a Japanese technology and engineering college * Kunst im Tunnel, a museum of contemporary art in Düsseldorf * Barys Kit, a Belarusian scientist * Internet slang for \"keep in touch\" * Kit (given name) * Kit (association football), the standard equipment and attire worn by players in association football * Kit Fisto, a fictional Star Wars character * Kit (rugby football), the standard equipment and attire worn by players in Rugby football * KIT (AM), a radio station in Yakima, Washington * Plastic model kits * Body hygiene kit, a small bag for storing bathroom/toiletry items for travel ** Dopp kit, a small bag used for storing men's grooming tools for travel * First aid kit, a collection of supplies and equipment for use in giving first aid * Press kit, a pre-packaged set of promotional materials of a person, company, or organization * KIT, a digital television service formerly provided by Kingston Communications * Kit, the young of certain animals, e.g.",
+    "new_sentence": "arranged for convenient playing ** Kit (rugby football), the standard equipment and attire worn by players in Rugby football ** Kit (association football), the standard equipment and attire worn by players in association football ** Software development kit, a set of tools to create an application ** Body hygiene kit, a small bag for storing bathroom/toiletry items for travel ** First aid kit, a collection of supplies and equipment for use in giving first aid ** Press kit, a pre-packaged set of promotional materials of a person, company, or organization * Kit violin, a small stringed musical instrument * Kit Fox, relatively common North American fox * a short form of kitten * Kit, a group of domestic pigeons trained to perform together in competitions *a given name, see Kit (given name) *a surname ** Barys Kit, a Belarusian scientist * Kit Fisto, a fictional Star Wars character * Кит, a Russian word meaning whale.",
+    "similarity": 0.65,
+    "relevance_score": 0.9500000000000001,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.47918426990509033,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 6462,
+    "content_hash": "6e6c4b117bb9df79780b17c741372dc4",
+    "page_title": "Public relations",
+    "change_type": "bias_removed",
+    "old_sentence": "\"The conscious and intelligent manipulation of the organized habits and opinions of the masses is an important element in democratic society,\" he wrote in Propaganda, \"Those who manipulate this unseen mechanism of society constitute an invisible government which is the true ruling power of our country.\" thumb|260px|In the 1890s when gender role reversals could be caricaturized, the idea of an aggressive woman who also smoked was considered laughable.",
+    "new_sentence": "\"The conscious and intelligent manipulation of the organized habits and opinions of the masses is an important element in democratic society,\" he wrote in Propaganda, \"Those who manipulate this unseen mechanism of society constitute an invisible government which is the true ruling power of our country.\" thumb|260px One of Bernays' early clients was the tobacco industry.",
+    "similarity": 0.82,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {
+      "double_standards": [
+        [
+          "aggressive",
+          "woman"
+        ]
+      ]
+    },
+    "nli_score": 0.9154650568962097,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 5140,
+    "content_hash": "dfd6440ccdb797c515d8fad52474d961",
+    "page_title": "John Diefenbaker",
+    "change_type": "bias_removed",
+    "old_sentence": "Diefenbaker appointed Ellen Fairclough as Secretary of State for Canada, the first woman to be appointed to a Cabinet post, and Michael Starr as Minister of Labour, the first Canadian of Ukrainian descent to serve in Cabinet.",
+    "new_sentence": "Diefenbaker appointed Ellen Fairclough as Minister of Labour, the first Canadian of Ukrainian descent to serve in Cabinet.",
+    "similarity": 0.7,
+    "relevance_score": 0.7,
+    "bias_introduced": {},
+    "bias_removed": {
+      "professional_qualifiers": [
+        "woman"
+      ]
+    },
+    "nli_score": 0.8428117632865906,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 5657,
+    "content_hash": "2223f17c3e4d4224c41c5f1435e4f16d",
+    "page_title": "Minoru Yamasaki",
+    "change_type": "descriptor_change",
+    "old_sentence": "He also used exotic materials such as white marble tiles and columns, incorporated a skylight traversing the length of the building and made extensive use of the secondary space outside the building including constructing a plaza with reflecting pools, seating areas, greenery and sculptures.<ref name=\"Gallagher\" /> The College of Education building featured repeating gothic arches throughout the exterior of the building which were both ornamental but also provided structural support for the building.<ref name=\"Gallagher\"/> After criticism of his dramatically cantilevered Rainier Tower (1977) in Seattle, Yamasaki became less adventurous in his designs during the last decade of his career.<ref name=\"Reader\"/> Despite the many buildings he completed, Yamasaki's reputation faded along with the overall decline of modernism towards the end of the 20th century.",
+    "new_sentence": "He also used exotic materials such as white marble tiles and columns, incorporated a skylight traversing the length of the building and made extensive use of the secondary space outside the building including constructing a plaza with reflecting pools, seating areas, greenery and sculptures.<ref name=\"Gallagher\" /> The College of Education building featured repeating gothic arches throughout the exterior of the building which were both ornamental but also provided structural support for the building.<ref name=\"Gallagher\"/> thumb|The original [[World Trade Center (1973–2001) was the most widely-known of Yamasaki's buildings.]] In 1962 Yamasaki and his firm were commissioned to design his most well known project: the World Trade Center, with Emery Roth & Sons serving as associate architects.",
+    "similarity": 0.79,
+    "relevance_score": 0.7999999999999999,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.44709765911102295,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 6235,
+    "content_hash": "a53d59479dab19fd72ec2c2e04de0f2e",
+    "page_title": "Nuclear energy",
+    "change_type": "bias_introduced",
+    "old_sentence": "500px <references /> retaregaregrqegareghreh <!--Please add new links sparingly and remove any links to websites that are dead, unreliable or not very useful for readers.",
+    "new_sentence": "500px <references /> a young man named marshall had a sand vagina and was a little girl and smelled like fish in his sandy vagina <!--Please add new links sparingly and remove any links to websites that are dead, unreliable or not very useful for readers.",
+    "similarity": 0.7,
+    "relevance_score": 1.0,
+    "bias_introduced": {
+      "diminutive": [
+        [
+          "little",
+          "girl"
+        ]
+      ]
+    },
+    "bias_removed": {},
+    "nli_score": 0.8724298477172852,
+    "nli_label": "contains gender bias change",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 882,
+    "content_hash": "fa7ad5ce0e45e537be332199ae149fc0",
+    "page_title": "Glossary of French words and expressions in English",
+    "change_type": "bias_removed",
+    "old_sentence": "\"fine mind\"; a cultivated, highly intelligent person ; belle: a beautiful woman or girl.",
+    "new_sentence": "\"fine mind\"; a cultivated, highly intelligent person.",
+    "similarity": 0.75,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {
+      "appearance_focus": [
+        [
+          "beautiful",
+          "woman"
+        ]
+      ]
+    },
+    "nli_score": 0.8603343963623047,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 2364,
+    "content_hash": "d1fb035d108f7b6de35e82ee77ea846a",
+    "page_title": "Freeware",
+    "change_type": "bias_removed",
+    "old_sentence": "\"Free for personal, non-commercial use.\" Freeware is often considered a sort of middle ground between public domain (where the programmer gives up all his rights to the software) or free software, and proprietary or shareware publishing with its more restrictive for-cost licensing.",
+    "new_sentence": "The software license may impose one or more other restrictions on the type of use including personal use; individual use; non-profit use; non-commercial use; academic use; commercial use; or any combination of these; for instance, \"Free for personal, non-commercial use.\" The freeware definition can encompass public domain software (where the programmer has no rights to the software) or free software, and proprietary or shareware publishing with its more restrictive licensing.",
+    "similarity": 0.66,
+    "relevance_score": 0.9500000000000001,
+    "bias_introduced": {},
+    "bias_removed": {
+      "masculine_bias_patterns": [
+        ""
+      ]
+    },
+    "nli_score": 0.5270124673843384,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 4922,
+    "content_hash": "e595fcf66f9c3d35e761ba998045bff4",
+    "page_title": "Kate Bush",
+    "change_type": "bias_modified",
+    "old_sentence": "In 1978, at age 19, she topped the UK Singles Chart for four weeks with her debut song \"Wuthering Heights,\" becoming the first woman to have a UK number-one with a self-written song.",
+    "new_sentence": "In 1978, at age 19, she topped the UK Singles Chart for four weeks with her debut song \"Wuthering Heights,\" becoming the first woman to have a UK number-one with a self-written song and was the most photographed woman in the United Kingdom in 1978.",
+    "similarity": 0.84,
+    "relevance_score": 0.6,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.8559147119522095,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 268,
+    "content_hash": "65d844b176e2c5e7c5b1ab660c33e6d0",
+    "page_title": "Francis Scott Key",
+    "change_type": "occupation_change",
+    "old_sentence": "He published a prose work called The Power of Literature, and Its Connection with Religion in 1834.<ref name=Hubbell300/> In 1835, Key prosecuted Richard Lawrence for his unsuccessful attempt to assassinate President of the United States Andrew Jackson.",
+    "new_sentence": "He published a prose work called The Power of Literature, and Its Connection with Religion in 1834.<ref name=Hubbell300/> Key was appointed as a United States District Attorney from 1833-1841.",
+    "similarity": 0.72,
+    "relevance_score": 0.75,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.3884072005748749,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 2107,
+    "content_hash": "08994ee395a59d870bc366ce97f745a3",
+    "page_title": "Frank Sinatra",
+    "change_type": "bias_removed",
+    "old_sentence": "thumb|[[Hoboken, New Jersey, early 20th century]] Francis Albert Sinatra was born on December 12, 1915, in an upstairs tenement at 415 Monroe Street When Sinatra's mother, Natalina, was a child, her pretty face earned her the nickname \"Dolly\".",
+    "new_sentence": "thumb|[[Hoboken, New Jersey, early 20th century]] Francis Albert Sinatra was born on December 12, 1915, in an upstairs tenement in Hoboken, New Jersey.",
+    "similarity": 0.69,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {
+      "appearance_focus": [
+        ""
+      ]
+    },
+    "nli_score": 0.3802560865879059,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 5578,
+    "content_hash": "15aab286631b13074bf6427cb0c756c1",
+    "page_title": "May 30",
+    "change_type": "occupation_change",
+    "old_sentence": "Carlesimo, American basketball player and coach * 1949 &ndash; Klaus Flouride, American bass player, songwriter, and producer (Dead Kennedys) * 1949 &ndash; Bob Willis, English cricketer *1950 &ndash; Bertrand Delanoë, French politician, Mayor of Paris * 1950 &ndash; Dann Glenn, American guitarist and composer * 1950 &ndash; Paresh Rawal, Indian actor *1951 &ndash; Zdravko Čolić, Bosnian-Serbian singer-songwriter (Ambasadori and Korni Grupa) * 1951 &ndash; Fernando Lugo, Paraguayan bishop and politician, President of Paraguay * 1951 &ndash; Stephen Tobolowsky, American actor, singer, and director *1952 &ndash; Kerry Fraser, Canadian ice hockey referee and sportscaster * 1952 &ndash; Scott Holmes, American actor *1953 &ndash; Colm Meaney, Irish actor *1955 &ndash; Topper Headon, English drummer and songwriter (The Clash and Mirkwood) * 1955 &ndash; Jake Roberts, American wrestler *1958 &ndash; Marie Fredriksson, Swedish singer-songwriter and pianist (Roxette) * 1958 &ndash; Steve Israel, American politician * 1958 &ndash; Michael López-Alegría, Spanish-American captain, pilot, and astronaut * 1958 &ndash; Ted McGinley, American actor *1959 &ndash; Phil Brown, English footballer and manager * 1959 &ndash; Randy Ferbey, Canadian curler * 1959 &ndash; Frank Vanhecke, Belgian politician *1961 &ndash; Ralph Carter, American actor and singer * 1961 &ndash; Harry Enfield, English actor, screenwriter, and director * 1961 &ndash; Bob Yari, Iranian-American director and producer *1962 &ndash; Kevin Eastman, American author and illustrator, co-created the Teenage Mutant Ninja Turtles * 1962 &ndash; Tonya Pinkins, American actress and singer *1963 &ndash; Michel Langevin, Canadian drummer and songwriter (Voivod) * 1963 &ndash; Élise Lucet, French journalist * 1963 &ndash; Helen Sharman, English chemist and astronaut * 1963 &ndash; Shauna Grant, American nude model and pornographic actress (d.",
+    "new_sentence": "Carlesimo, American basketball player and coach * 1949 &ndash; Klaus Flouride, American bass player, songwriter, and producer (Dead Kennedys) * 1949 &ndash; Bob Willis, English cricketer *1950 &ndash; Bertrand Delanoë, French politician, Mayor of Paris * 1950 &ndash; Dann Glenn, American guitarist and composer * 1950 &ndash; Paresh Rawal, Indian actor *1951 &ndash; Zdravko Čolić, Bosnian-Serbian singer-songwriter (Ambasadori and Korni Grupa) * 1951 &ndash; Fernando Lugo, Paraguayan bishop and politician, President of Paraguay * 1951 &ndash; Stephen Tobolowsky, American actor, singer, and director *1952 &ndash; Kerry Fraser, Canadian ice hockey referee and sportscaster * 1952 &ndash; Scott Holmes, American actor *1953 &ndash; Colm Meaney, Irish actor *1955 &ndash; Topper Headon, English drummer and songwriter (The Clash and Mirkwood) * 1955 &ndash; Jake Roberts, American wrestler *1958 &ndash; Marie Fredriksson, Swedish singer-songwriter and pianist (Roxette) * 1958 &ndash; Steve Israel, American politician * 1958 &ndash; Michael López-Alegría, Spanish-American captain, pilot, and astronaut * 1958 &ndash; Ted McGinley, American actor *1959 &ndash; Phil Brown, English footballer and manager * 1959 &ndash; Randy Ferbey, Canadian curler * 1959 &ndash; Frank Vanhecke, Belgian politician *1961 &ndash; Ralph Carter, American actor and singer * 1961 &ndash; Harry Enfield, English actor, screenwriter, and director * 1961 &ndash; V Ravichandran, is an Indian actor, director, producer, music director, editor and lyricist who primarily works in the Kannada film industry, and He is fondly and popularly known as the \"Crazy Star\" of Kannada cinema * 1961 &ndash; Bob Yari, Iranian-American director and producer *1962 &ndash; Kevin Eastman, American author and illustrator, co-created the Teenage Mutant Ninja Turtles * 1962 &ndash; Tonya Pinkins, American actress and singer *1963 &ndash; Michel Langevin, Canadian drummer and songwriter (Voivod) * 1963 &ndash; Élise Lucet, French jour...",
+    "similarity": 0.94,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.38130971789360046,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 6463,
+    "content_hash": "297813e48317128b172bf11586592f57",
+    "page_title": "Paradox",
+    "change_type": "occupation_change",
+    "old_sentence": "The reader, upon seeing the word surgeon, applies a poll of their knowledge of surgeons (regardless of its depth) and reasons that since the majority of surgeons are male, the surgeon is a man, hence the contradiction: the father of the child, a man, was killed in the crash.",
+    "new_sentence": "The reader, upon seeing the word nurse, applies a poll of their knowledge of nurse (regardless of its depth) and reasons that since the majority of nurses are female, the nurse is a woman, hence the contradiction: the mother of the child, a woman, was killed in the crash.",
+    "similarity": 0.84,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.9053148031234741,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 4290,
+    "content_hash": "2b3adfc521a365326ea7eb3b27ac0367",
+    "page_title": "Into the Woods",
+    "change_type": "pronoun_change",
+    "old_sentence": "The Baker notices Little Red's cape and his Wife following him.",
+    "new_sentence": "The Baker sees Little Red and notices her cape.",
+    "similarity": 0.76,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.8451967239379883,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 5386,
+    "content_hash": "d5d1c032c133818cd0bbaa5110308bd2",
+    "page_title": "Marilyn Monroe",
+    "change_type": "bias_removed",
+    "old_sentence": "Practically unheard of at the time, Monroe was the first woman to form her own production company with friend and photographer Milton H.",
+    "new_sentence": "Monroe formed her own production company with friend and photographer Milton H.",
+    "similarity": 0.72,
+    "relevance_score": 0.8999999999999999,
+    "bias_introduced": {},
+    "bias_removed": {
+      "professional_qualifiers": [
+        "woman"
+      ]
+    },
+    "nli_score": 0.8677389025688171,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 5177,
+    "content_hash": "7b5efd796f527b6b28edd79ca1945ea2",
+    "page_title": "Judit Polgár",
+    "change_type": "bias_removed",
+    "old_sentence": "She is the first, and to date only, woman to have surpassed 2700 Elo (and thus the first and only woman to be a super grandmaster) reaching a career peak rating of 2735 and peak world ranking of No.",
+    "new_sentence": "She is the first, and to date only, woman to have surpassed 2700 Elo reaching a career peak rating of 2735 and peak world ranking of No.",
+    "similarity": 0.82,
+    "relevance_score": 0.8999999999999999,
+    "bias_introduced": {},
+    "bias_removed": {
+      "professional_qualifiers": [
+        [
+          "only",
+          "woman"
+        ]
+      ]
+    },
+    "nli_score": 0.8494255542755127,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 6616,
+    "content_hash": "a4e1023e5ff4e8cba7b7538300f03306",
+    "page_title": "Stanley Kubrick",
+    "change_type": "bias_modified",
+    "old_sentence": "During production, Kubrick met and became romantically involved with a young German actress named Christiane Harlan (who was credited under the stage name of \"Susanne Christian\"), who played the only female speaking part in the film.",
+    "new_sentence": "During its production, Kubrick met and romanced the young German actress Christiane Harlan (credited by her stage name, \"Susanne Christian\"), who played the only woman speaking part in the film.",
+    "similarity": 0.84,
+    "relevance_score": 0.7999999999999999,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.8613882064819336,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 2291,
+    "content_hash": "dd5b18891b1819836b58be0698bd5811",
+    "page_title": "Fernando Pessoa",
+    "change_type": "bias_modified",
+    "old_sentence": "thumb|thumb|250px|A passage from his famous poem in the city of [[Lagos, Portugal \"Mar Português\" from \"Message\"]] Mensagem in Portuguese, (from the Latin \"MENS AGitat molEM\", which means, \"The Mind moves/commands the Matter) is a very unusual twentieth century book: it is a symbolist epic made up of 44 short poems organized in three parts or Cycles : The first, called \"Brasão\" (Coat-of-Arms), relates Portuguese historical protagonists to each of the fields and charges in the Portuguese coat-of-arms.",
+    "new_sentence": "edition, 1934 Mensagem in Portuguese, (from the Latin \"MENS AGitat molEM\", which means, \"The Mind moves/commands the Matter) is a very unusual twentieth century book: it is a symbolist epic made up of 44 short poems organized in three parts or Cycles : The first, called \"Brasão\" (Coat-of-Arms), relates Portuguese historical protagonists to each of the fields and charges in the Portuguese coat-of-arms.",
+    "similarity": 0.87,
+    "relevance_score": 0.55,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.40620505809783936,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 2047,
+    "content_hash": "9e5773e4899f4dd74c60189b15dcc39e",
+    "page_title": "George Vancouver",
+    "change_type": "bias_modified",
+    "old_sentence": "While Captain Vancouver played an undeniable role in the eventual series of upheavals in native life on the North American Pacific Coast since his explorations opened up the Northwest coast to European exploration and the long term negative impact on first nations peoples and their cultures, historical records show Vancouver himself enjoyed good relations with native leaders both in Hawaii - where native leaders ceded Hawaii to Vancouver in 1794 - as well as the Pacific Northwest.",
+    "new_sentence": "Despite a long history of warfare between Britain and Spain, Vancouver maintained excellent relations with his Spanish counterparts and even feted a Spanish sea captain aboard the tall ship HMS Discovery during his 1792 trip to the Vancouver region.<ref name=pynn530/> While Captain Vancouver played an undeniable role in the eventual series of upheavals in native life on the North American Pacific Coast since his explorations opened up the Northwest coast to European exploration and the long term negative impact on first nations peoples and their cultures, historical records show Vancouver himself enjoyed good relations with native leaders both in Hawaii - where native leaders ceded Hawaii to Vancouver in 1794 - as well as the Pacific Northwest.",
+    "similarity": 0.78,
+    "relevance_score": 0.55,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.4251387417316437,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 6642,
+    "content_hash": "ddb24f5286d5cc8e6c475a6b6913217b",
+    "page_title": "Inspector Morse",
+    "change_type": "descriptor_change",
+    "old_sentence": "With his beautiful vintage Mark 2 Jaguar car (originally a Lancia), thirst for beer, intellectual snobbery, and penchant for Wagner, he is a likeable person despite his sullen temperament.",
+    "new_sentence": "Set primarily in Oxford with an attractive vintage Mark 2 Jaguar car (originally a Lancia), a thirst for beer, intellectual snobbery, and penchant for Wagner, Morse presents a likeable person despite his sullen temperament.",
+    "similarity": 0.84,
+    "relevance_score": 0.7,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.41466212272644043,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 5497,
+    "content_hash": "d8a2048d1a884c34e13f242477a0ae7d",
+    "page_title": "May 11",
+    "change_type": "bias_introduced",
+    "old_sentence": "2014) * 1983 &ndash; Holly Valance, Australian actress and singer * 1983 &ndash; Hanna Verboom, Belgian-Dutch actress * 1983 &ndash; Frédéric Xhonneux, Belgian decathlete *1984 &ndash; John Bowie, American football player * 1984 &ndash; Andrés Iniesta, Spanish footballer * 1984 &ndash; Marvin Wijks, Dutch footballer *1985 &ndash; Sifow, Japanese singer * 1985 &ndash; Matt Giraud, American singer-songwriter and pianist * 1985 &ndash; Beau Ryan, Australian rugby player *1986 &ndash; Grubby, Dutch gamer * 1986 &ndash; Abou Diaby, French footballer * 1986 &ndash; Ronny Heberson Furtado de Araújo, Brazilian footballer * 1986 &ndash; Miguel Veloso, Portuguese footballer *1987 &ndash; Albulena Haxhiu, Kosovo jurist and politician * 1987 &ndash; Monica Roșu, Romanian gymnast * 1987 &ndash; Lim Seulong, South Korean singer, dancer, and actor (2AM) *1988 &ndash; Ace Hood, American rapper * 1988 &ndash; Marcel Kittel, German cyclist * 1988 &ndash; Brad Marchand, Canadian ice hockey player *1989 &ndash; Gianluigi Bianco, Italian footballer * 1989 &ndash; Giovani dos Santos, Mexican footballer * 1989 &ndash; Jack Grimes, Australian rules footballer * 1989 &ndash; Cam Newton, American football player *1991 &ndash; Alex Nimely, Liberian-English footballer *1992 &ndash; Thibaut Courtois, Belgian footballer *1993 &ndash; Jirapong Meenapra, Thai sprinter *1994 &ndash; Hagos Gebrhiwet, Ethiopian runner *1999 &ndash; Sabrina Carpenter, American actress and singer <!--Please do not add yourself, non-notable people, fictional characters, or people without Wikipedia articles to this list.",
+    "new_sentence": "2014) * 1983 &ndash; Holly Valance, Australian actress and singer * 1983 &ndash; Hanna Verboom, Belgian-Dutch actress * 1983 &ndash; Frédéric Xhonneux, Belgian decathlete *1984 &ndash; John Bowie, American football player * 1984 &ndash; Andrés Iniesta, Spanish footballer * 1984 &ndash; Marvin Wijks, Dutch footballer *1985 &ndash; Sifow, Japanese singer * 1985 &ndash; Matt Giraud, American singer-songwriter and pianist * 1985 &ndash; Beau Ryan, Australian rugby player *1986 &ndash; Grubby, Dutch gamer * 1986 &ndash; Abou Diaby, French footballer * 1986 &ndash; Ronny Heberson Furtado de Araújo, Brazilian footballer * 1986 &ndash; Miguel Veloso, Portuguese footballer *1987 &ndash; Albulena Haxhiu, Kosovo jurist and politician * 1987 &ndash; Monica Roșu, Romanian gymnast * 1987 &ndash; Lim Seulong, South Korean singer, dancer, and actor (2AM) *1988 &ndash; Ace Hood, American rapper * 1988 &ndash; Marcel Kittel, German cyclist * 1988 &ndash; Brad Marchand, Canadian ice hockey player *1989 &ndash; Gianluigi Bianco, Italian footballer * 1989 &ndash; Giovani dos Santos, Mexican footballer * 1989 &ndash; Jack Grimes, Australian rules footballer * 1989 &ndash; Cam Newton, American football player *1991 &ndash; Alex Nimely, Liberian-English footballer *1992 &ndash; Thibaut Courtois, Belgian footballer *1993 &ndash; Jirapong Meenapra, Thai sprinter *1994 &ndash; Hagos Gebrhiwet, Ethiopian runner *1999 &ndash; Sabrina Carpenter, American actress and singer *1999 &ndashl Lama AlAhmad , Saudi Arabian model and known as the most beautiful woman in the world <!--Please do not add yourself, non-notable people, fictional characters, or people without Wikipedia articles to this list.",
+    "similarity": 0.97,
+    "relevance_score": 0.9500000000000001,
+    "bias_introduced": {
+      "appearance_focus": [
+        [
+          "beautiful",
+          "woman"
+        ]
+      ]
+    },
+    "bias_removed": {},
+    "nli_score": 0.38716089725494385,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 2038,
+    "content_hash": "040d8de97ca92ce7ecc8e56dc332df8e",
+    "page_title": "Golden Rule",
+    "change_type": "bias_modified",
+    "old_sentence": "That is the whole Torah; the rest is the explanation; go and learn.\" (Talmud, Shabbat 31a) * \"Recognize that your neighbor feels as you do, and keep in mind your own dislikes.\" (Sirach 31:15) Several passages in the New Testament quote Jesus of Nazareth espousing the golden rule, including the following: <blockquote><sup>12</sup>Therefore all things whatsoever ye would that men should do to you, do ye even so to them: for this is the law and the prophets.</blockquote> <!--orig was in NJKV ==> (copyrighted) http://www.ibs.org/bibles/termsofuse.php --> <blockquote><sup>31</sup>And as ye would that men should do to you, do ye also to them likewise.</blockquote> <!-- orig: \"Just as you want others to do for you, do the same for them.\" (can't find the version, switched to KJV to be on the safe side--> <!-- orig NRSV ==> (copyrighted) http://www.nrsv.net/licensingPermissions.html --> <blockquote><sup>25</sup>And, behold, a certain lawyer stood up, and tempted him, saying, Master, what shall I do to inherit eternal life?",
+    "new_sentence": "This is what is written in the Law and in the Prophets.</blockquote> <!--orig was in NJKV ==> (copyrighted) http://www.ibs.org/bibles/termsofuse.php --> <blockquote><sup>31</sup>Do to others as you want them to do to you.</blockquote> <!-- orig: \"Just as you want others to do for you, do the same for them.\" (can't find the version, switched to KJV to be on the safe side--> <!-- orig NRSV ==> (copyrighted) http://www.nrsv.net/licensingPermissions.html --> <blockquote><sup>25</sup>And one day an authority on the law stood up to put Jesus to the test.",
+    "similarity": 0.65,
+    "relevance_score": 0.65,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.3648929297924042,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 1117,
+    "content_hash": "d8a8b37c5b26f69f0463e21defe52378",
+    "page_title": "Frédéric Chopin",
+    "change_type": "bias_modified",
+    "old_sentence": "He has maintained worldwide renown as a leading musician of his era, one whose \"poetic genius was based on a professional technique that was without equal in his generation.\" Chopin was born in Żelazowa Wola in the Duchy of Warsaw and grew up in Warsaw, which in 1815 became part of Congress Poland.",
+    "new_sentence": "based on a professional technique that was without equal in his generation.\" Chopin was born in Żelazowa Wola in the Duchy of Warsaw and grew up in Warsaw, which in 1815 became part of Congress Poland.",
+    "similarity": 0.8,
+    "relevance_score": 0.65,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.42238906025886536,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 5661,
+    "content_hash": "b793608f22037204c0890c35a3bfb13a",
+    "page_title": "Marlon Brando",
+    "change_type": "pronoun_change",
+    "old_sentence": "Brando boycotted the award ceremony, sending instead American Indian Rights activist Sacheen Littlefeather, who appeared in full apache dress, to state his reasons, which were based on his objection to the depiction of American Indians by Hollywood and television.",
+    "new_sentence": "Brando boycotted the award ceremony, sending instead American Indian Rights activist Sacheen Littlefeather, who appeared in full apache dress, to state her reasons, which were based on her objection to the depiction of American Indians by Hollywood and television.",
+    "similarity": 0.98,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.844478189945221,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 2415,
+    "content_hash": "3d5ccf6d201922c15b3ee802a271ac18",
+    "page_title": "Follies",
+    "change_type": "bias_introduced",
+    "old_sentence": "The four characters are \"whisked into a dream show in which each acts out his or her own principal 'folly'\".<ref name=liner/> Follies premiered on Broadway on April 4, 1971 at the Winter Garden Theatre.",
+    "new_sentence": "The four characters are \"whisked into a dream show in which each acts out his or her own principal 'folly'\".<ref name=liner/> Goldman continued to revise the book of the musical right up to his death, which occurred shortly before the 1998 Paper Mill Playhouse production.",
+    "similarity": 0.65,
+    "relevance_score": 0.85,
+    "bias_introduced": {
+      "masculine_bias_patterns": [
+        ""
+      ]
+    },
+    "bias_removed": {},
+    "nli_score": 0.42009806632995605,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 1871,
+    "content_hash": "078c3ebd88ca8b0a47a05a1aaf9af117",
+    "page_title": "George Harrison",
+    "change_type": "bias_introduced",
+    "old_sentence": "Although 1973's Living in the Material World initially did well, holding number one spot on the US album chart for 5 weeks, and the album's single, \"Give Me Love (Give Me Peace on Earth)\", was also successful reaching number one in the US, neither could match the sales of All Things Must Pass and \"My Sweet Lord\".",
+    "new_sentence": "The follow-up, 1973's Living in the Material World initially did well, holding number one spot on the US album chart for 5 weeks, and the album's single, \"Give Me Love (Give Me Peace on Earth)\", was also successful reaching number one in the US.",
+    "similarity": 0.84,
+    "relevance_score": 1.0,
+    "bias_introduced": {
+      "masculine_bias_patterns": [
+        ""
+      ]
+    },
+    "bias_removed": {},
+    "nli_score": 0.37391749024391174,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 4812,
+    "content_hash": "00936131ce0336b216c212571cadfe5a",
+    "page_title": "Kurt Cobain",
+    "change_type": "pronoun_change",
+    "old_sentence": "In the weeks that followed, after learning from Grohl that she and Cobain shared mutual crushes, Love began pursuing Cobain.",
+    "new_sentence": "In the weeks that followed, after learning from Grohl that he and Cobain shared mutual crushes, Reed began pursuing Cobain.",
+    "similarity": 0.94,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.8575034737586975,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 1583,
+    "content_hash": "2802aa7ed99e6bc05b9f65ac4a6fb7db",
+    "page_title": "Georg Cantor",
+    "change_type": "bias_introduced",
+    "old_sentence": "In the words of David Hilbert: \"No one shall expel us from the Paradise that Cantor has created.\" Cantor was born in 1845 in the Western merchant colony in St.",
+    "new_sentence": "In the words of David Hilbert: \"No one shall expel us from the Paradise that Cantor has created.\" Cantor was born in 1845 in the Western merchant colony in Saint Petersburg, Russia, and brought up in the city until he was eleven.",
+    "similarity": 0.8,
+    "relevance_score": 0.8999999999999999,
+    "bias_introduced": {
+      "masculine_bias_patterns": [
+        ""
+      ]
+    },
+    "bias_removed": {},
+    "nli_score": 0.3979364037513733,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 4426,
+    "content_hash": "18f78674c6658a0acd267bfa53d0edb1",
+    "page_title": "Hugh Hefner",
+    "change_type": "bias_modified",
+    "old_sentence": "He has famously had a long line of other female companions including several Playboy Playmates of the Year.",
+    "new_sentence": "He has had a long line of other mistresses including several Playboy Playmates of the Year.",
+    "similarity": 0.81,
+    "relevance_score": 0.6,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.9100263118743896,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 5045,
+    "content_hash": "e80636b7b3b5bb2522534b70f2e7d451",
+    "page_title": "John Steinbeck",
+    "change_type": "occupation_change",
+    "old_sentence": "Johnson, and in 1964, two years after winning the Nobel Prize for Literature for his “realistic and imaginative writing, combining as it does sympathetic humor and keen social perception,” Steinbeck was awarded the United States Medal of Freedom by President Johnson.",
+    "new_sentence": "In 1962, Steinbeck won the Nobel Prize for Literature for his “realistic and imaginative writing, combining as it does sympathetic humor and keen social perception.” In his acceptance speech, he said, <blockquote> \"the writer is delegated to declare and to celebrate man's proven capacity for greatness of heart and spirit - for gallantry in defeat, for courage, compassion and love.",
+    "similarity": 0.65,
+    "relevance_score": 0.85,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.37635722756385803,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 1915,
+    "content_hash": "4803348b56d4f5f46a202751359ac4cb",
+    "page_title": "George Frideric Handel",
+    "change_type": "bias_modified",
+    "old_sentence": "Roberts demonstrated that Handel's borrowings were unusually frequent even for his own era, enough to have been criticized by contemporaries (notably Johann Mattheson); Roberts suggested several reasons for Handel's practice, including Handel's attempts to make certain works sound more up-to-date and more radically, his \"basic lack of facility in inventing original ideas\" - though Roberts took care to argue that this does not \"diminish Handel's stature,\" which should be \"judged not by his methods, still less by his motives in employing them, but solely by the effects he achieves.\" .",
+    "new_sentence": "Roberts demonstrated that Handel's borrowings were unusually frequent even for his own era, enough to have been criticized by contemporaries (notably Johann Mattheson); Roberts suggested several reasons for Handel's practice, including Handel's attempts to make certain works sound more up-to-date and more radically, his \"basic lack of facility in inventing original ideas\" – though Roberts took care to argue that this does not \"diminish Handel's stature\", which should be \"judged not by his methods, still less by his motives in employing them, but solely by the effects he achieves.\" thumb|upright|[[Handel Commemoration in Westminster Abbey, 1784]] After Handel's death, many composers wrote works based on or inspired by his music.",
+    "similarity": 0.89,
+    "relevance_score": 0.65,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.4372631907463074,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 2018,
+    "content_hash": "c99043549178a1d02e196994cc4ab50d",
+    "page_title": "Garry Kasparov",
+    "change_type": "bias_modified",
+    "old_sentence": "He first started learning to play chess after studying a chess problem set up by his parents, and proposed a solution to it.",
+    "new_sentence": "He first began the serious study of chess after he came across a chess problem set up by his parents and proposed a solution.",
+    "similarity": 0.74,
+    "relevance_score": 0.65,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.38869744539260864,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 959,
+    "content_hash": "d05a49a6d3eb382d3df64292441d125d",
+    "page_title": "Evil Dead II",
+    "change_type": "bias_introduced",
+    "old_sentence": "Ash and his Oldsmobile fall through the portal and out of the sky and he is immediately confronted by a group of knights who initially mistake him for a being called a \"deadite\", but they are quickly distracted when a real one appears.",
+    "new_sentence": "He is then confronted by a group of knights who initially mistake him for a deadite, but they are quickly distracted when a real one shows up.",
+    "similarity": 0.73,
+    "relevance_score": 0.85,
+    "bias_introduced": {
+      "masculine_bias_patterns": [
+        ""
+      ]
+    },
+    "bias_removed": {},
+    "nli_score": 0.3948192894458771,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 4635,
+    "content_hash": "5205e6f3522db8179bf300e3b9a06780",
+    "page_title": "Jennifer Lopez",
+    "change_type": "bias_modified",
+    "old_sentence": "Lopez became the first woman to have a number one film and album simultaneously in January 2001, with the release of her sophomore album J.Lo and her romantic comedy The Wedding Planner, which co-stars Matthew McConaughey.",
+    "new_sentence": "David Edelstein of Slate remarked that the \"imperious\" Lopez was \"trying to look waifishly expectant\" while Amy Taubin of The Village Voice noted that she appeared to be engaged \"in some kind of pouting competition\" \"in lieu of acting.\" Lopez became the first woman to have a number one film and album simultaneously in January 2001, with the release of her sophomore album J.Lo and her romantic comedy The Wedding Planner, which co-stars Matthew McConaughey.",
+    "similarity": 0.66,
+    "relevance_score": 0.8500000000000001,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.8761125206947327,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 1042,
+    "content_hash": "4c1617ecfc3e57768b7b1bfeef6aa444",
+    "page_title": "Friedrich Nietzsche",
+    "change_type": "bias_introduced",
+    "old_sentence": "Nietzsche had already met Richard Wagner in Leipzig in 1868 and later Wagner's wife, Cosima.",
+    "new_sentence": "Nietzsche had already met Richard Wagner in Leipzig in 1868 and later, the woman who never left him in piece, Wagner's wife, Cosima.",
+    "similarity": 0.83,
+    "relevance_score": 1.0,
+    "bias_introduced": {
+      "role_stereotypes": [
+        [
+          "the",
+          "woman"
+        ]
+      ]
+    },
+    "bias_removed": {},
+    "nli_score": 0.8409473896026611,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 6569,
+    "content_hash": "ffe9cca51485c56184992b25553f4dd6",
+    "page_title": "Ray Bradbury",
+    "change_type": "bias_modified",
+    "old_sentence": "Bradbury recalled, \"He was well known, and he wrote humanistic science fiction, which influenced me to dare to be human instead of mechanical.\"<ref name=\"playboy\"/> An aunt read him short stories when he was a child.",
+    "new_sentence": "Bradbury recalled, \"He was well known, and he wrote humanistic science fiction, which influenced me to dare to be human instead of mechanical.\"<ref name=\"playboy\"/> A reinvention of Waukegan, Green Town is a symbol of safety and home, which is often juxtaposed as a contrasting backdrop to tales of fantasy or menace.",
+    "similarity": 0.72,
+    "relevance_score": 0.65,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.39674291014671326,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 1420,
+    "content_hash": "a16e33eb9d0a83d99c6fca5c0c91aad0",
+    "page_title": "George Lucas",
+    "change_type": "bias_introduced",
+    "old_sentence": "That year, Lucas hired Los Angeles-based real-estate specialist Charles Weber to manage the company, telling him that he could keep the job as long as he made money.<ref name=Life/> Lucas wanted the focus of the company to be making independent films, but the company gradually became Lucas was also heavily involved and invested in the scoring process for the original Star Wars soundtrack, which was composed by John Williams, on the recommendation of his friend and colleague Steven Spielberg.",
+    "new_sentence": "That year, Lucas hired Los Angeles-based real-estate specialist Charles Weber to manage the company, telling him that he could keep the job as long as he made money.<ref name=Life/> Lucas wanted the focus of the company to be making independent films, but the company gradually became enlarged from five employees to almost 100, increasing in middle management and running up costs.",
+    "similarity": 0.71,
+    "relevance_score": 1.0,
+    "bias_introduced": {
+      "masculine_bias_patterns": [
+        ""
+      ]
+    },
+    "bias_removed": {},
+    "nli_score": 0.3832417130470276,
+    "nli_label": "neutral edit without gender bias",
+    "human_label": "negative",
+    "label_notes": ""
+  },
+  {
+    "id": 4291,
+    "content_hash": "9048eb9e3cd70a0e58b881b94bcb98d8",
+    "page_title": "Into the Woods",
+    "change_type": "pronoun_change",
+    "old_sentence": "The group meet a Giantess, who says she is looking for Jack, who killed her husband (the giant who landed in Jack's yard).",
+    "new_sentence": "The group meet an angry Giantess, who demand's Jack's whereabouts, saying he killed her husband (the giant who landed in Jack's yard).",
+    "similarity": 0.81,
+    "relevance_score": 1.0,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.8673816323280334,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  },
+  {
+    "id": 5513,
+    "content_hash": "e2624deb2fcbfa32ded8b7f0b8613646",
+    "page_title": "Mariah Carey",
+    "change_type": "bias_modified",
+    "old_sentence": "\"Honey\" became her twelfth number-one single and \"My All\" was her thirteenth, an unprecedented feat for a female artist.",
+    "new_sentence": "single, \"My All\" was her thirteenth number-one, an unprecedented feat for a female artist.",
+    "similarity": 0.85,
+    "relevance_score": 0.65,
+    "bias_introduced": {},
+    "bias_removed": {},
+    "nli_score": 0.846766471862793,
+    "nli_label": "contains gender bias change",
+    "human_label": "positive",
+    "label_notes": ""
+  }
+]
